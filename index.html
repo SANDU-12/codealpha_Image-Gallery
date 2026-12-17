@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7f2">
+  <title>PicNova - Images Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-shape shape-one">✿</div>
+  <div class="floating-shape shape-two">♡</div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✿</span><span>PicNova<span class="brand-period">.</span></span></a>
+            <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Find a little joy..." aria-label="Search gallery"></label>
+    <a class="top-button" href="#gallery">Image Gallery </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="tiny-label"><span>✦</span> A HAPPY LITTLE PHOTO PLACE <span>✦</span></div>
+        <h1>Collect the<br><span>little joys.</span></h1>
+        <p class="hero-text">Explore a beautiful collection of images, discover amazing moments, and enjoy your favourite pictures all in one place.</p>
+        <a class="primary-button" href="#gallery">Explore the gallery </a>
+      </div>
+      <div class="hero-collage">
+        <div class="photo-frame frame-main"><img src="https://img.magnific.com/free-photo/traveler-photograph-journey-tourist-girl-lady-concept_53876-31611.jpg?semt=ais_hybrid&w=740&q=80" alt="Soft pink flowers in a sunny garden"><span class="frame-tag">little things ♡</span></div>
+        <div class="photo-frame frame-small"><img src="https://thumbs.dreamstime.com/b/portrait-beautiful-happy-woman-white-teeth-smiling-beauty-attractive-healthy-girl-perfect-smile-blonde-hair-fresh-face-76138238.jpg" alt="Sunny lake and mountain landscape"></div>
+        <div class="sticker sticker-sun">☼</div>
+        <div class="sticker sticker-star">✧</div>
+        <div class="doodle">so lovely!</div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-top">
+        <div><div class="tiny-label"><span>✦</span> THE HAPPY COLLECTION</div><h2>A gallery full of <span>sunshine.</span></h2></div>
+       
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter photos">
+          <button class="filter active" data-filter="all" type="button">Everything <span>12</span></button>
+          <button class="filter" data-filter="nature" type="button">🌿 Nature</button>
+          <button class="filter" data-filter="flowers" type="button">🌷 Flowers</button>
+          <button class="filter" data-filter="travel" type="button">☁️ Travel</button>
+          <button class="filter" data-filter="food" type="button">🍓 Sweet treats</button>
+        </div>
+
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <article class="photo-card featured" data-category="flowers" data-title="Blush in bloom" data-location="A little garden" data-image="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Blush in bloom"><img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=900&q=85" alt="Pink flowers blooming in a garden" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Blush in bloom</h3></div><span>01</span></div>
+        </article>
+        <article class="photo-card" data-category="travel" data-title="Somewhere dreamy" data-location="Mountain lake" data-image="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Somewhere dreamy"><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=85" alt="Beautiful mountain lake in the sunshine" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Somewhere dreamy</h3>></div><span>02</span></div>
+        </article>
+        <article class="photo-card" data-category="food" data-title="Sweet little treat" data-location="Sunday brunch" data-image="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Sweet little treat"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=85" alt="Pretty dessert with fresh berries" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Sweet little treat</h3></div><span>03</span></div>
+        </article>
+        <article class="photo-card" data-category="nature" data-title="Green daydream" data-location="The quiet forest" data-image="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" ar<ia-label="View Green daydream"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Sunlight shining through a green forest" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Green daydream</h3></div><span>04</span></div>
+        </article>
+        <article class="photo-card wide" data-category="travel" data-title="A sea of blue" data-location="Somewhere by the sea" data-image="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View A sea of blue"><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85" alt="Turquoise ocean and a sandy beach" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>A sea of blue</h3></div><span>05</span></div>
+        </article>
+        <article class="photo-card" data-category="flowers" data-title="Petal party" data-location="Springtime" data-image="https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Petal party"><img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=900&q=85" alt="Fresh green leaves and plants" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Petal party</h3></div><span>06</span></div>
+        </article>
+        <article class="photo-card" data-category="food" data-title="Berry sweet" data-location="A tiny café" data-image="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Berry sweet"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Delicious cake with berries" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Berry sweet</h3></p></div><span>07</span></div>
+        </article>
+        <article class="photo-card" data-category="nature" data-title="Wild and free" data-location="Mountain trails" data-image="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Wild and free"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85" alt="Majestic mountains beneath a blue sky" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Wild and free</h3></div><span>08</span></div>
+        </article>
+        <article class="photo-card" data-category="travel" data-title="Golden afternoon" data-location="A sunny escape" data-image="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Golden afternoon"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85" alt="Golden sunlight over a peaceful mountain lake" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Golden afternoon</h3></div><span>09</span></div>
+        </article>
+        <article class="photo-card" data-category="flowers" data-title="Soft and sunny" data-location="Flower market" data-image="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Soft and sunny"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHmHSBSkjgMaQWSe9hGkQiM5WRx0XQGtAXQpDpQ7Re-FrjKHrRKWa1h8&s=10" alt="Colorful bouquet of flowers" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Soft and sunny</h3></div><span>10</span></div>
+        </article>
+        <article class="photo-card wide" data-category="nature" data-title="A breath of fresh air" data-location="The countryside" data-image="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View A breath of fresh air"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85" alt="Sunrise over a misty green countryside" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>A breath of fresh air</h3></div><span>11</span></div>
+        </article>
+        <article class="photo-card" data-category="food" data-title="Little sugar moment" data-location="Dessert o'clock" data-image="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=90">
+          <button class="photo-button" type="button" aria-label="View Little sugar moment"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85" alt="Sweet dessert treat" loading="lazy"><span class="view-pill">take a peek ↗</span></button>
+          <div class="photo-caption"><div><h3>Little sugar moment</h3></div><span>12</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Oh no, no little joys found! Try another search. ♡</p>
+      <div class="gallery-footer"><span id="resultCount">SHOWING 12 HAPPY MOMENTS</span><span>KEEP THE GOOD THINGS CLOSE <b>♡</b></span></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-doodle">♡</div>
+      <div><div class="tiny-label"><span>✦</span> A LITTLE REMINDER</div><h2>Life is sweeter<br>in the <span>little moments.</span></h2></div>
+      <p>Take a breath, notice the colors, save a memory and remember to find joy in the everyday. Thanks for stopping by our happy little corner of the internet.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">✿</span><span>PicNova<span class="brand-period">.</span></span></a><span> <span id="year"></span></span><a href="#gallery">BACK TO THE TOP </a></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="close" id="closeLightbox" aria-label="Close viewer" type="button">×</button>
+    <button class="arrow previous" id="prevPhoto" aria-label="Previous photo" type="button">‹</button>
+    <figure><img id="lightboxImage" src="" alt=""><figcaption><div><h2 id="lightboxTitle"></h2><p id="lightboxLocation"></p></div><span id="lightboxCount"></span></figcaption></figure>
+    <button class="arrow next" id="nextPhoto" aria-label="Next photo" type="button">›</button>
+    <p class="viewer-hint">← → TO WANDER · ESC TO CLOSE</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
